@@ -1,0 +1,2466 @@
+{
+  "shipId": "SHIP-001",
+  "shipName": "Kapal Nelayan Bengkalis",
+  "startTime": "2026-01-06T15:25:13.091Z",
+  "endTime": "2026-01-06T15:29:07.957Z",
+  "totalEntries": 117,
+  "data": [
+    {
+      "timestamp": "2026-01-06T15:25:15.106Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465,
+        "longitude": 102.15,
+        "altitude": 0,
+        "speed": 0.1,
+        "heading": 0
+      },
+      "imu": {
+        "pitch": -0.76,
+        "roll": -2.02,
+        "yaw": 1.96
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:17.116Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465001,
+        "longitude": 102.15,
+        "altitude": 0,
+        "speed": 0.2,
+        "heading": 0
+      },
+      "imu": {
+        "pitch": -0.86,
+        "roll": -1.88,
+        "yaw": 1.79
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:19.127Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465003,
+        "longitude": 102.15,
+        "altitude": 0,
+        "speed": 0.3,
+        "heading": 356.36
+      },
+      "imu": {
+        "pitch": -0.94,
+        "roll": -2.1,
+        "yaw": 354.13
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:21.130Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465006,
+        "longitude": 102.15,
+        "altitude": 0,
+        "speed": 0.4,
+        "heading": 356.36
+      },
+      "imu": {
+        "pitch": -0.68,
+        "roll": -2.08,
+        "yaw": 357.4
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:23.136Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465009,
+        "longitude": 102.15,
+        "altitude": 0,
+        "speed": 0.5,
+        "heading": 356.36
+      },
+      "imu": {
+        "pitch": -0.71,
+        "roll": -1.9,
+        "yaw": 356.7
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:25.139Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465014,
+        "longitude": 102.149999,
+        "altitude": 0,
+        "speed": 0.6,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -0.67,
+        "roll": -2.15,
+        "yaw": 351.28
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:27.142Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465019,
+        "longitude": 102.149999,
+        "altitude": 0,
+        "speed": 0.7,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.06,
+        "roll": -1.86,
+        "yaw": 352.9
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:29.149Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465026,
+        "longitude": 102.149998,
+        "altitude": 0,
+        "speed": 0.8,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -0.93,
+        "roll": -1.99,
+        "yaw": 353.83
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:31.153Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465033,
+        "longitude": 102.149997,
+        "altitude": 0,
+        "speed": 0.9,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -0.69,
+        "roll": -1.91,
+        "yaw": 353.06
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:33.159Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465041,
+        "longitude": 102.149996,
+        "altitude": 0,
+        "speed": 1,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.18,
+        "roll": -2.11,
+        "yaw": 354.23
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:35.164Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465051,
+        "longitude": 102.149994,
+        "altitude": 0,
+        "speed": 1.1,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -0.82,
+        "roll": -1.99,
+        "yaw": 353.89
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:37.178Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465061,
+        "longitude": 102.149993,
+        "altitude": 0,
+        "speed": 1.2,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.26,
+        "roll": -2.21,
+        "yaw": 350.97
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:39.188Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465072,
+        "longitude": 102.149992,
+        "altitude": 0,
+        "speed": 1.3,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -0.99,
+        "roll": -1.9,
+        "yaw": 351.4
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:41.195Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465084,
+        "longitude": 102.14999,
+        "altitude": 0,
+        "speed": 1.4,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.39,
+        "roll": -2.04,
+        "yaw": 353.7
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:43.199Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465097,
+        "longitude": 102.149988,
+        "altitude": 0,
+        "speed": 1.5,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.39,
+        "roll": -2.1,
+        "yaw": 350.11
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:45.208Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.46511,
+        "longitude": 102.149986,
+        "altitude": 0,
+        "speed": 1.6,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.38,
+        "roll": -1.85,
+        "yaw": 353.85
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:47.216Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465125,
+        "longitude": 102.149984,
+        "altitude": 0,
+        "speed": 1.7,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.49,
+        "roll": -1.96,
+        "yaw": 352
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:49.225Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465141,
+        "longitude": 102.149982,
+        "altitude": 0,
+        "speed": 1.8,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.21,
+        "roll": -2.04,
+        "yaw": 353.41
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:51.226Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465157,
+        "longitude": 102.14998,
+        "altitude": 0,
+        "speed": 1.9,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.37,
+        "roll": -1.82,
+        "yaw": 354.57
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:53.233Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465175,
+        "longitude": 102.149978,
+        "altitude": 0,
+        "speed": 2,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.26,
+        "roll": -1.86,
+        "yaw": 351.58
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:55.235Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465193,
+        "longitude": 102.149975,
+        "altitude": 0,
+        "speed": 2.1,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.2,
+        "roll": -2.01,
+        "yaw": 352.01
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:57.241Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465212,
+        "longitude": 102.149973,
+        "altitude": 0,
+        "speed": 2.2,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.56,
+        "roll": -2.13,
+        "yaw": 350.28
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:25:59.256Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465233,
+        "longitude": 102.14997,
+        "altitude": 0,
+        "speed": 2.3,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.6,
+        "roll": -1.8,
+        "yaw": 350.65
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:01.261Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465254,
+        "longitude": 102.149967,
+        "altitude": 0,
+        "speed": 2.4,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.44,
+        "roll": -2,
+        "yaw": 353.08
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:03.267Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465276,
+        "longitude": 102.149964,
+        "altitude": 0,
+        "speed": 2.5,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.62,
+        "roll": -1.94,
+        "yaw": 350.49
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:05.276Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465299,
+        "longitude": 102.149961,
+        "altitude": 0,
+        "speed": 2.6,
+        "heading": 352.39
+      },
+      "imu": {
+        "pitch": -1.32,
+        "roll": -2.1,
+        "yaw": 350.14
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:07.278Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465323,
+        "longitude": 102.149958,
+        "altitude": 0,
+        "speed": 2.7,
+        "heading": 354.16
+      },
+      "imu": {
+        "pitch": -1.41,
+        "roll": -1.77,
+        "yaw": 354.51
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:09.282Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465347,
+        "longitude": 102.149955,
+        "altitude": 0,
+        "speed": 2.8,
+        "heading": 354.16
+      },
+      "imu": {
+        "pitch": -1.38,
+        "roll": -2.09,
+        "yaw": 353.27
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:11.291Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465373,
+        "longitude": 102.149953,
+        "altitude": 0,
+        "speed": 2.9,
+        "heading": 354.16
+      },
+      "imu": {
+        "pitch": -1.51,
+        "roll": -1.83,
+        "yaw": 352.01
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:13.302Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.4654,
+        "longitude": 102.14995,
+        "altitude": 0,
+        "speed": 3,
+        "heading": 354.16
+      },
+      "imu": {
+        "pitch": -1.58,
+        "roll": -1.61,
+        "yaw": 353.38
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:15.315Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465428,
+        "longitude": 102.149947,
+        "altitude": 0,
+        "speed": 3.1,
+        "heading": 354.16
+      },
+      "imu": {
+        "pitch": -1.5,
+        "roll": -1.54,
+        "yaw": 352.3
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:17.316Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465456,
+        "longitude": 102.149944,
+        "altitude": 0,
+        "speed": 3.2,
+        "heading": 354.16
+      },
+      "imu": {
+        "pitch": -1.64,
+        "roll": -1.95,
+        "yaw": 352.58
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:19.322Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465486,
+        "longitude": 102.149941,
+        "altitude": 0,
+        "speed": 3.3,
+        "heading": 354.16
+      },
+      "imu": {
+        "pitch": -1.76,
+        "roll": -1.77,
+        "yaw": 355.88
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:21.335Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465516,
+        "longitude": 102.149938,
+        "altitude": 0,
+        "speed": 3.4,
+        "heading": 354.16
+      },
+      "imu": {
+        "pitch": -1.7,
+        "roll": -1.63,
+        "yaw": 352.3
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:23.344Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465548,
+        "longitude": 102.149935,
+        "altitude": 0,
+        "speed": 3.5,
+        "heading": 354.16
+      },
+      "imu": {
+        "pitch": -1.52,
+        "roll": -1.66,
+        "yaw": 353.04
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:25.350Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.46558,
+        "longitude": 102.149932,
+        "altitude": 0,
+        "speed": 3.6,
+        "heading": 354.16
+      },
+      "imu": {
+        "pitch": -1.79,
+        "roll": -1.52,
+        "yaw": 353.5
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:27.351Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465613,
+        "longitude": 102.149928,
+        "altitude": 0,
+        "speed": 3.7,
+        "heading": 357.66
+      },
+      "imu": {
+        "pitch": -1.74,
+        "roll": -1.65,
+        "yaw": 356.43
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:29.365Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465647,
+        "longitude": 102.149927,
+        "altitude": 0,
+        "speed": 3.8,
+        "heading": 357.66
+      },
+      "imu": {
+        "pitch": -1.92,
+        "roll": -1.85,
+        "yaw": 357.87
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:31.380Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465683,
+        "longitude": 102.149925,
+        "altitude": 0,
+        "speed": 3.9,
+        "heading": 357.66
+      },
+      "imu": {
+        "pitch": -1.94,
+        "roll": -1.6,
+        "yaw": 358.94
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:33.389Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465719,
+        "longitude": 102.149924,
+        "altitude": 0,
+        "speed": 4,
+        "heading": 357.66
+      },
+      "imu": {
+        "pitch": -2,
+        "roll": -1.67,
+        "yaw": 357.17
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:35.400Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465756,
+        "longitude": 102.149922,
+        "altitude": 0,
+        "speed": 4.1,
+        "heading": 357.66
+      },
+      "imu": {
+        "pitch": -1.68,
+        "roll": -1.73,
+        "yaw": 359.37
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:37.406Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465794,
+        "longitude": 102.149921,
+        "altitude": 0,
+        "speed": 4.2,
+        "heading": 357.66
+      },
+      "imu": {
+        "pitch": -2.16,
+        "roll": -1.68,
+        "yaw": 359.3
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:39.414Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465833,
+        "longitude": 102.149919,
+        "altitude": 0,
+        "speed": 4.3,
+        "heading": 357.66
+      },
+      "imu": {
+        "pitch": -2.09,
+        "roll": -1.58,
+        "yaw": 355.16
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:41.420Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465872,
+        "longitude": 102.149918,
+        "altitude": 0,
+        "speed": 4.4,
+        "heading": 357.66
+      },
+      "imu": {
+        "pitch": -1.92,
+        "roll": -1.3,
+        "yaw": 356.02
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:43.421Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465913,
+        "longitude": 102.149916,
+        "altitude": 0,
+        "speed": 4.5,
+        "heading": 0.82
+      },
+      "imu": {
+        "pitch": -1.9,
+        "roll": -1.6,
+        "yaw": 2.28
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:45.426Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465955,
+        "longitude": 102.149917,
+        "altitude": 0,
+        "speed": 4.6,
+        "heading": 1.71
+      },
+      "imu": {
+        "pitch": -1.71,
+        "roll": -1.3,
+        "yaw": 2.31
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:47.431Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.465997,
+        "longitude": 102.149918,
+        "altitude": 0,
+        "speed": 4.7,
+        "heading": 3.76
+      },
+      "imu": {
+        "pitch": -2.11,
+        "roll": -1.21,
+        "yaw": 4.17
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:49.445Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466041,
+        "longitude": 102.149921,
+        "altitude": 0,
+        "speed": 4.8,
+        "heading": 3.76
+      },
+      "imu": {
+        "pitch": -2.09,
+        "roll": -1.04,
+        "yaw": 5.44
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:51.448Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466085,
+        "longitude": 102.149924,
+        "altitude": 0,
+        "speed": 4.9,
+        "heading": 3.76
+      },
+      "imu": {
+        "pitch": -1.89,
+        "roll": -1.03,
+        "yaw": 6.04
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:53.448Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466131,
+        "longitude": 102.149927,
+        "altitude": 0,
+        "speed": 5,
+        "heading": 3.76
+      },
+      "imu": {
+        "pitch": -2.16,
+        "roll": -1.12,
+        "yaw": 5.88
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:55.450Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466177,
+        "longitude": 102.14993,
+        "altitude": 0,
+        "speed": 5.1,
+        "heading": 3.76
+      },
+      "imu": {
+        "pitch": -1.78,
+        "roll": -1.45,
+        "yaw": 1.54
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:57.455Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466224,
+        "longitude": 102.149933,
+        "altitude": 0,
+        "speed": 5.2,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -1.85,
+        "roll": -1.03,
+        "yaw": 6.57
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:26:59.459Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466272,
+        "longitude": 102.14994,
+        "altitude": 0,
+        "speed": 5.3,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -1.8,
+        "roll": -1.08,
+        "yaw": 8.21
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:01.465Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.46632,
+        "longitude": 102.149947,
+        "altitude": 0,
+        "speed": 5.4,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -1.98,
+        "roll": -1.19,
+        "yaw": 8.85
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:03.470Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.46637,
+        "longitude": 102.149954,
+        "altitude": 0,
+        "speed": 5.5,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -2.01,
+        "roll": -1.14,
+        "yaw": 8.81
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:05.476Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.46642,
+        "longitude": 102.149962,
+        "altitude": 0,
+        "speed": 5.6,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -2.05,
+        "roll": -0.88,
+        "yaw": 8.55
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:07.482Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466472,
+        "longitude": 102.149969,
+        "altitude": 0,
+        "speed": 5.7,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -2.08,
+        "roll": -0.91,
+        "yaw": 9.12
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:09.489Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466524,
+        "longitude": 102.149977,
+        "altitude": 0,
+        "speed": 5.8,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -1.77,
+        "roll": -1.19,
+        "yaw": 10.88
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:11.491Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466577,
+        "longitude": 102.149985,
+        "altitude": 0,
+        "speed": 5.9,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -1.79,
+        "roll": -1.21,
+        "yaw": 10.77
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:13.494Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466631,
+        "longitude": 102.149993,
+        "altitude": 0,
+        "speed": 6,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -2.13,
+        "roll": -1.26,
+        "yaw": 5.92
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:15.499Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466686,
+        "longitude": 102.150001,
+        "altitude": 0,
+        "speed": 6.1,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -1.83,
+        "roll": -0.86,
+        "yaw": 6.19
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:17.502Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466742,
+        "longitude": 102.150009,
+        "altitude": 0,
+        "speed": 6.2,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -2.21,
+        "roll": -0.77,
+        "yaw": 10.66
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:19.515Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466799,
+        "longitude": 102.150018,
+        "altitude": 0,
+        "speed": 6.3,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -1.98,
+        "roll": -0.88,
+        "yaw": 10.07
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:21.527Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466857,
+        "longitude": 102.150026,
+        "altitude": 0,
+        "speed": 6.4,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -2.02,
+        "roll": -0.99,
+        "yaw": 6.64
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:23.529Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466915,
+        "longitude": 102.150035,
+        "altitude": 0,
+        "speed": 6.5,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -2.2,
+        "roll": -1.08,
+        "yaw": 6.52
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:25.534Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.466975,
+        "longitude": 102.150044,
+        "altitude": 0,
+        "speed": 6.6,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -1.92,
+        "roll": -0.73,
+        "yaw": 8.15
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:27.534Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.467036,
+        "longitude": 102.150053,
+        "altitude": 0,
+        "speed": 6.7,
+        "heading": 8.39
+      },
+      "imu": {
+        "pitch": -1.79,
+        "roll": -0.97,
+        "yaw": 6.89
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:29.549Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.467097,
+        "longitude": 102.150062,
+        "altitude": 0,
+        "speed": 6.8,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -2.03,
+        "roll": -0.5,
+        "yaw": 11.33
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:31.554Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.467159,
+        "longitude": 102.150072,
+        "altitude": 0,
+        "speed": 6.9,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -2.19,
+        "roll": -0.75,
+        "yaw": 10.77
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:33.560Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.467222,
+        "longitude": 102.150083,
+        "altitude": 0,
+        "speed": 7,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.78,
+        "roll": -0.62,
+        "yaw": 8.66
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:35.568Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.467286,
+        "longitude": 102.150093,
+        "altitude": 0,
+        "speed": 7.1,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.81,
+        "roll": -0.76,
+        "yaw": 11.99
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:37.569Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.467351,
+        "longitude": 102.150104,
+        "altitude": 0,
+        "speed": 7.2,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.73,
+        "roll": -0.36,
+        "yaw": 11.65
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:39.569Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.467417,
+        "longitude": 102.150115,
+        "altitude": 0,
+        "speed": 7.3,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.94,
+        "roll": -0.48,
+        "yaw": 11.6
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:41.573Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.467484,
+        "longitude": 102.150127,
+        "altitude": 0,
+        "speed": 7.4,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -2.01,
+        "roll": -0.77,
+        "yaw": 8.96
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:43.580Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.467551,
+        "longitude": 102.150138,
+        "altitude": 0,
+        "speed": 7.5,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.98,
+        "roll": -0.72,
+        "yaw": 12.03
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:45.585Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.46762,
+        "longitude": 102.15015,
+        "altitude": 0,
+        "speed": 7.6,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -2.01,
+        "roll": -0.6,
+        "yaw": 10.49
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:47.587Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.467689,
+        "longitude": 102.150161,
+        "altitude": 0,
+        "speed": 7.7,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.93,
+        "roll": -0.58,
+        "yaw": 11.75
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:49.590Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.46776,
+        "longitude": 102.150173,
+        "altitude": 0,
+        "speed": 7.8,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -2.15,
+        "roll": -0.5,
+        "yaw": 7.59
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:51.594Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.467831,
+        "longitude": 102.150185,
+        "altitude": 0,
+        "speed": 7.9,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.76,
+        "roll": -0.38,
+        "yaw": 8.1
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:53.603Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.467903,
+        "longitude": 102.150197,
+        "altitude": 0,
+        "speed": 8,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -2,
+        "roll": -0.29,
+        "yaw": 10.2
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:55.605Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.467976,
+        "longitude": 102.150209,
+        "altitude": 0,
+        "speed": 8.1,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.95,
+        "roll": -0.5,
+        "yaw": 7.7
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:57.612Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.46805,
+        "longitude": 102.150222,
+        "altitude": 0,
+        "speed": 8.2,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -2.07,
+        "roll": -0.25,
+        "yaw": 10.85
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:27:59.627Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.468125,
+        "longitude": 102.150234,
+        "altitude": 0,
+        "speed": 8.3,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.84,
+        "roll": -0.37,
+        "yaw": 9.4
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:01.631Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.468201,
+        "longitude": 102.150247,
+        "altitude": 0,
+        "speed": 8.4,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.59,
+        "roll": -0.33,
+        "yaw": 10.53
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:03.645Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.468278,
+        "longitude": 102.15026,
+        "altitude": 0,
+        "speed": 8.5,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.83,
+        "roll": -0.08,
+        "yaw": 7.12
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:05.650Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.468356,
+        "longitude": 102.150273,
+        "altitude": 0,
+        "speed": 8.6,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.76,
+        "roll": -0.11,
+        "yaw": 11.49
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:07.659Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.468434,
+        "longitude": 102.150286,
+        "altitude": 0,
+        "speed": 8.7,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.84,
+        "roll": -0.24,
+        "yaw": 9.42
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:09.665Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.468514,
+        "longitude": 102.1503,
+        "altitude": 0,
+        "speed": 8.8,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.73,
+        "roll": -0.23,
+        "yaw": 12.02
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:11.671Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.468594,
+        "longitude": 102.150313,
+        "altitude": 0,
+        "speed": 8.9,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.51,
+        "roll": -0.03,
+        "yaw": 8.82
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:13.687Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.468676,
+        "longitude": 102.150327,
+        "altitude": 0,
+        "speed": 9,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.86,
+        "roll": 0.21,
+        "yaw": 10.77
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:15.691Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.468758,
+        "longitude": 102.150341,
+        "altitude": 0,
+        "speed": 9.1,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.4,
+        "roll": 0.23,
+        "yaw": 9.5
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:17.696Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.468841,
+        "longitude": 102.150355,
+        "altitude": 0,
+        "speed": 9.2,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.73,
+        "roll": 0.05,
+        "yaw": 8.23
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:19.711Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.468925,
+        "longitude": 102.150369,
+        "altitude": 0,
+        "speed": 9.3,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.69,
+        "roll": 0.26,
+        "yaw": 10.62
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:21.716Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.46901,
+        "longitude": 102.150383,
+        "altitude": 0,
+        "speed": 9.4,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.56,
+        "roll": 0.46,
+        "yaw": 9.92
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:23.721Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.469096,
+        "longitude": 102.150398,
+        "altitude": 0,
+        "speed": 9.5,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.37,
+        "roll": 0.31,
+        "yaw": 10.47
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:25.729Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.469183,
+        "longitude": 102.150412,
+        "altitude": 0,
+        "speed": 9.6,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.58,
+        "roll": 0.29,
+        "yaw": 10.07
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:27.730Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.469271,
+        "longitude": 102.150427,
+        "altitude": 0,
+        "speed": 9.7,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.39,
+        "roll": 0.53,
+        "yaw": 10.69
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:29.738Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.469359,
+        "longitude": 102.150442,
+        "altitude": 0,
+        "speed": 9.8,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.65,
+        "roll": 0.69,
+        "yaw": 7.57
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:31.744Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.469449,
+        "longitude": 102.150457,
+        "altitude": 0,
+        "speed": 9.9,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.67,
+        "roll": 0.53,
+        "yaw": 11.86
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:33.745Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.46954,
+        "longitude": 102.150472,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.27,
+        "roll": 0.47,
+        "yaw": 11.59
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:35.751Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.469631,
+        "longitude": 102.150488,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 9.54
+      },
+      "imu": {
+        "pitch": -1.66,
+        "roll": 0.55,
+        "yaw": 11.28
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:37.751Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.469722,
+        "longitude": 102.150503,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 12.33
+      },
+      "imu": {
+        "pitch": -1.34,
+        "roll": 0.51,
+        "yaw": 13.2
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:39.760Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.469813,
+        "longitude": 102.150523,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 12.33
+      },
+      "imu": {
+        "pitch": -1.28,
+        "roll": 0.72,
+        "yaw": 11.64
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:41.764Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.469903,
+        "longitude": 102.150543,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 12.33
+      },
+      "imu": {
+        "pitch": -1.51,
+        "roll": 0.62,
+        "yaw": 13.84
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:43.767Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.469994,
+        "longitude": 102.150562,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 12.33
+      },
+      "imu": {
+        "pitch": -1.24,
+        "roll": 0.47,
+        "yaw": 13.1
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:45.781Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.470085,
+        "longitude": 102.150582,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 12.33
+      },
+      "imu": {
+        "pitch": -1.32,
+        "roll": 0.7,
+        "yaw": 14.07
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:47.795Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.470175,
+        "longitude": 102.150602,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 12.33
+      },
+      "imu": {
+        "pitch": -1.28,
+        "roll": 0.81,
+        "yaw": 14.49
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:49.805Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.470266,
+        "longitude": 102.150622,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 12.33
+      },
+      "imu": {
+        "pitch": -1.16,
+        "roll": 0.64,
+        "yaw": 12.25
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:51.816Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.470356,
+        "longitude": 102.150642,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 12.33
+      },
+      "imu": {
+        "pitch": -1.23,
+        "roll": 1.12,
+        "yaw": 13.31
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:53.819Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.470447,
+        "longitude": 102.150661,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 12.33
+      },
+      "imu": {
+        "pitch": -0.84,
+        "roll": 0.99,
+        "yaw": 10.89
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:55.823Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.470537,
+        "longitude": 102.150681,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 12.33
+      },
+      "imu": {
+        "pitch": -1.07,
+        "roll": 1.19,
+        "yaw": 12.21
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:57.830Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.470628,
+        "longitude": 102.150701,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 12.33
+      },
+      "imu": {
+        "pitch": -1.09,
+        "roll": 0.84,
+        "yaw": 13.47
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:28:59.833Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.470718,
+        "longitude": 102.150721,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 12.33
+      },
+      "imu": {
+        "pitch": -1,
+        "roll": 0.9,
+        "yaw": 10.6
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:29:01.843Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.470809,
+        "longitude": 102.150741,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 12.33
+      },
+      "imu": {
+        "pitch": -0.77,
+        "roll": 1.14,
+        "yaw": 13.27
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:29:03.851Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.4709,
+        "longitude": 102.15076,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 10.57
+      },
+      "imu": {
+        "pitch": -1.04,
+        "roll": 0.95,
+        "yaw": 8.89
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:29:05.854Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.470991,
+        "longitude": 102.150777,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 10.57
+      },
+      "imu": {
+        "pitch": -0.92,
+        "roll": 1.34,
+        "yaw": 10.39
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-01-06T15:29:07.861Z",
+      "shipId": "SHIP-001",
+      "shipName": "Kapal Nelayan Bengkalis",
+      "gps": {
+        "latitude": 1.471082,
+        "longitude": 102.150794,
+        "altitude": 0,
+        "speed": 10,
+        "heading": 10.57
+      },
+      "imu": {
+        "pitch": -0.74,
+        "roll": 1.12,
+        "yaw": 12.39
+      },
+      "environment": {
+        "seaCondition": "calm",
+        "waveHeight": 0.5
+      }
+    }
+  ]
+}
